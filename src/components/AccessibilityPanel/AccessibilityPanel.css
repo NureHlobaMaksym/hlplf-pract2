@@ -1,0 +1,28 @@
+.a11y-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.a11y-controls button.active {
+  box-shadow: inset 0 0 0 2px #fff;
+}
+
+.a11y-checklist {
+  margin: 0;
+  padding-left: 20px;
+  display: grid;
+  gap: 6px;
+}
+
+.a11y-help-title {
+  margin: 16px 0 8px;
+}
+
+.a11y-help-list {
+  margin: 0;
+  padding-left: 20px;
+  display: grid;
+  gap: 8px;
+}

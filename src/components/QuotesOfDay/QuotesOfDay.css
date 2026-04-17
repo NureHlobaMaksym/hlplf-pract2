@@ -1,0 +1,19 @@
+.quotes-widget {
+  display: grid;
+  gap: 12px;
+}
+
+.quote-block {
+  margin: 0;
+  border-left: 4px solid var(--primary);
+  padding: 8px 12px;
+  background: #f9fcfb;
+}
+
+.quote-block p {
+  margin: 0 0 6px;
+}
+
+.quote-block cite {
+  color: var(--muted);
+}

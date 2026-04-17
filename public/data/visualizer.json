@@ -1,0 +1,21 @@
+{
+  "course": "JavaScript + React",
+  "practice": {
+    "level": 2,
+    "task": 4,
+    "title": "Візуалізатор JSON"
+  },
+  "students": [
+    {
+      "name": "Анна",
+      "completed": true,
+      "score": 95
+    },
+    {
+      "name": "Олег",
+      "completed": false,
+      "score": 72
+    }
+  ],
+  "tags": ["json", "react", "fetch"]
+}
